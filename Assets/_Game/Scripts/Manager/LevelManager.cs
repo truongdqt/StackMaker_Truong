@@ -62,4 +62,10 @@ public class LevelManager : Singleton<LevelManager>
         level++;
         LoadLevel(level);
     }
+
+    public void RetryLevel()
+    {
+        LoadLevel(level); // chơi lại level hiện tại
+        UIManager.Instance.OpenMainMenuUI(); // mở UI retry hoặc menu
+    }
 }

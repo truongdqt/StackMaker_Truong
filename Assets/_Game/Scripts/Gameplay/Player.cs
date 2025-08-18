@@ -170,7 +170,7 @@ public class Player : MonoBehaviour
         {
             isMoving = false;
             GameManager.Instance.ChangeState(GameState.MainMenu);
-            UIManager.Instance.RetryButton();
+            LevelManager.Instance.RetryLevel();
         }
     }
 
